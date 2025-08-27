@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'founders';
+  src: url('../src/assets/fonts/FoundersGrotesk-Regular.otf');
+}
+@theme{
+  --font-founders: 'founders';
+}
+body,html{
+  background-color: black;
+  color: white;
+}
